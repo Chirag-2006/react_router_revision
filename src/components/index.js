@@ -4,4 +4,4 @@ import Footer from "./Footer/Footer";
 import Header from "./Header/Header";
 import Home from "./Home/Home";
 
-export default { Home, Header, Footer, Contact, About };
+export { Home, Header, Footer, Contact, About };
