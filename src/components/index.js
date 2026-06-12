@@ -3,5 +3,6 @@ import Contact from "./Contact/Contact";
 import Footer from "./Footer/Footer";
 import Header from "./Header/Header";
 import Home from "./Home/Home";
+import User from "./User/User";
 
-export { Home, Header, Footer, Contact, About };
+export { Home, Header, Footer, Contact, About, User };
