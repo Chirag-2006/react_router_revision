@@ -1,4 +1,5 @@
 import About from "./About/About";
+import Chirag from "./About/Chirag";
 import Contact from "./Contact/Contact";
 import Footer from "./Footer/Footer";
 import Github from "./Github/Github";
@@ -7,4 +8,4 @@ import Home from "./Home/Home";
 import User from "./User/User";
 
 
-export { Home, Header, Footer, Contact, About, User,Github };
+export { Home, Header, Footer, Contact, About, User,Github,Chirag };
