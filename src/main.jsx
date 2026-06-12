@@ -9,7 +9,7 @@ import {
   RouterProvider,
 } from "react-router-dom";
 import Layout from "./Layout.jsx";
-import { About, Contact, Home, User } from "./components";
+import { About, Contact, Github, Home, User } from "./components";
 
 // const router = createBrowserRouter([
 //   {
@@ -39,6 +39,7 @@ const router = createBrowserRouter(
       <Route path="about" element={<About />} />
       <Route path="contact" element={<Contact />} />
       <Route path="user/:userId" element={<User />} />
+      <Route path="github" element={<Github />} />
     </Route>,
   ),
 );
