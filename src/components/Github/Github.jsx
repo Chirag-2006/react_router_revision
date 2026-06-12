@@ -1,20 +1,38 @@
-import { useEffect, useState } from "react";
+// import { useEffect, useState } from "react";
+
+import { useLoaderData } from "react-router-dom";
 
 function Github() {
-  const [data, setData] = useState({});
+  const data = useLoaderData();
 
-  useEffect(() => {
-    fetch("https://randomuser.me/api/")
-      .then((response) => response.json())
-      .then((data) => {
-        // console.log(data);
-        setData(data.results[0]);
-      })
-      .catch((err) => {
-        console.log("Error", err);
-      });
-  }, []);
+  // const [data, setData] = useState({});
 
+  // useEffect(() => {
+  //   fetch("https://randomuser.me/api/")
+  //     .then((response) => response.json())
+  //     .then((data) => {
+  //       // console.log(data);
+  //       setData(data.results[0]);
+  //     })
+  //     .catch((err) => {
+  //       console.log("Error", err);
+  //     });
+  // }, []);
+
+  // github user
+  // const [data, setData] = useState({});
+
+  // useEffect(() => {
+  //   fetch("https://api.github.com/users/Chirag-2006")
+  //     .then((response) => response.json())
+  //     .then((data) => {
+  //       // console.log(data);
+  //       setData(data);
+  //     })
+  //     .catch((err) => {
+  //       console.log("Error", err);
+  //     });
+  // }, []);
 
   return (
     <>
@@ -22,13 +40,14 @@ function Github() {
         Random User
         <div className="flex flex-1 items-center justify-between ">
           <img
-            src={data?.picture?.large}
+            // src={data?.picture?.large}
+            src={data.avatar_url}
             alt="github photo"
             width={300}
             className="rounded-lg"
           />
           <div className="flex justify-center items-center w-full">
-            <h1>name {data?.name?.first}</h1>
+            <h1>name {data.name}</h1>
           </div>
         </div>
       </div>

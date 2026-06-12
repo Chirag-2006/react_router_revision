@@ -10,6 +10,7 @@ import {
 } from "react-router-dom";
 import Layout from "./Layout.jsx";
 import { About, Contact, Github, Home, User } from "./components";
+import { getUserInfo } from "./components/Github/githubInfo.js";
 
 // const router = createBrowserRouter([
 //   {
@@ -39,13 +40,16 @@ const router = createBrowserRouter(
       <Route path="about" element={<About />} />
       <Route path="contact" element={<Contact />} />
       <Route path="user/:userId" element={<User />} />
-      <Route path="github" element={<Github />} />
+      <Route loader={getUserInfo} path="github" element={<Github />} />
     </Route>,
   ),
 );
 
 createRoot(document.getElementById("root")).render(
   <StrictMode>
-    <RouterProvider router={router} />
+    <RouterProvider
+      router={router}
+      // hydrateFallbackElement={<div className="loading">Loading...</div>}
+    />
   </StrictMode>,
 );
